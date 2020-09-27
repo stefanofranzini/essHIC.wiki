@@ -1,4 +1,4 @@
-Welcome to essHIC tutorial. Here you will learn how to use this package to analyze your Hi-C data. You can find a working example of this tutorial in /path/to/tutorial.py
+Welcome to essHIC tutorial. Here you will learn how to use this package to analyze your Hi-C data. You can find a working example of this tutorial [at this link](https://github.com/stefanofranzini/essHIC/tree/master/essHIC/tutorial)
 
 ---
 ## Using essHIC in a python script
@@ -22,7 +22,7 @@ import essHIC
 
 To be able to complete this tutorial you will need to install **matplotlib** on your computer (if you installed **essHIC** from the python package manager, it will already be installed).
 
-You will also need to download the *raw_data* directory from /path/to/raw_data/. This directory contains 12 Hi-C experiments divided into 2 cell-types (GM12878 and IMR90), which we will analyze in this tutorial, as well as their metadata file. Copy *raw_data* into your working directory and let's get started.
+You will also need to download the [*raw_data* directory](https://github.com/stefanofranzini/essHIC/tree/master/essHIC/tutorial). This directory contains 12 Hi-C experiments divided into 2 cell-types (GM12878 and IMR90), which we will analyze in this tutorial, as well as their metadata file. Copy *raw_data* into your working directory and let's get started.
 
 ---
 ## Building a library of your experiments
